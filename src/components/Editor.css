@@ -1,0 +1,97 @@
+.editor-container {
+  display: flex;
+  flex-direction: column;
+}
+
+.room-title {
+  margin-bottom: 10px;
+}
+
+/* Buttons row */
+.actions {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+/* QR button */
+.qr-btn {
+  padding: 8px 12px;
+  background: #667eea;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.qr-btn:hover {
+  background: #5a67d8;
+}
+
+/* Copy button */
+.copy-btn {
+  padding: 8px 12px;
+  background: #48bb78;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.copy-btn:hover {
+  background: #38a169;
+}
+
+/* QR box */
+.qr-box {
+  background: #f7fafc;
+  padding: 15px;
+  border-radius: 10px;
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+/* Link text */
+.room-link {
+  font-size: 12px;
+  margin-top: 8px;
+  color: #555;
+}
+
+/* Textarea */
+.editor-textarea {
+  width: 100%;
+  height: 200px;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+  resize: none;
+  outline: none;
+}
+
+.editor-textarea:focus {
+  border-color: #667eea;
+}
+
+.upload-btn {
+  padding: 8px 12px;
+  background: #f59e0b;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.upload-btn:hover {
+  background: #d97706;
+}
+
+.image-preview {
+  margin-top: 12px;
+}
+
+.image-preview img {
+  max-width: 60%;
+  border-radius: 10px;
+}
